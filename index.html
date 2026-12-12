@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Trainplain</title>
+  <meta name="description" content="Privacy Policy for Trainplain, an iOS app for tracking and managing workouts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #3A292E;
+      --ink-soft: #543840;
+      --muted: #765D63;
+      --line: rgba(58, 41, 46, 0.1);
+      --surface: rgba(255, 255, 255, 0.72);
+      --accent: #773F4D;
+      --accent-soft: rgba(119, 63, 77, 0.12);
+      --bg-1: #E6EEE8;
+      --bg-2: #F7F1EC;
+      --bg-3: #F0E2E5;
+      --shadow: 0 24px 60px rgba(58, 41, 46, 0.08);
+      --radius: 20px;
+      --max: 42rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Manrope", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse 80% 50% at 10% -10%, rgba(119, 63, 77, 0.14), transparent 55%),
+        radial-gradient(ellipse 70% 45% at 100% 0%, rgba(83, 107, 96, 0.12), transparent 50%),
+        linear-gradient(165deg, var(--bg-1) 0%, var(--bg-2) 48%, var(--bg-3) 100%);
+      background-attachment: fixed;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.35;
+      background-image:
+        linear-gradient(rgba(58, 41, 46, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(58, 41, 46, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 70% 60% at 50% 20%, black, transparent);
+    }
+
+    .page {
+      position: relative;
+      width: min(100% - 2rem, var(--max));
+      margin: 0 auto;
+      padding: 3.5rem 0 5rem;
+      animation: rise 0.7s ease-out both;
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      margin-bottom: 2.75rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-block;
+      font-family: "Sora", sans-serif;
+      font-size: clamp(2.25rem, 6vw, 3rem);
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+      color: var(--ink);
+      margin-bottom: 1.25rem;
+      animation: rise 0.8s 0.05s ease-out both;
+    }
+
+    h1 {
+      font-family: "Sora", sans-serif;
+      font-size: clamp(1.55rem, 4vw, 1.9rem);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 0.65rem;
+      animation: rise 0.8s 0.12s ease-out both;
+    }
+
+    .updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      animation: rise 0.8s 0.18s ease-out both;
+    }
+
+    .updated::before {
+      content: "";
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+      margin-bottom: 2.5rem;
+      animation: rise 0.8s 0.22s ease-out both;
+    }
+
+    main {
+      display: grid;
+      gap: 1.35rem;
+      animation: rise 0.85s 0.28s ease-out both;
+    }
+
+    section {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      border-radius: var(--radius);
+      padding: 1.45rem 1.5rem 1.55rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    section:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 28px 64px rgba(58, 41, 46, 0.1);
+    }
+
+    h2 {
+      font-family: "Sora", sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 0.7rem;
+    }
+
+    p {
+      color: var(--ink-soft);
+      font-size: 0.98rem;
+      margin-bottom: 0.85rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(119, 63, 77, 0.35);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    a:hover {
+      color: #5F323E;
+      border-bottom-color: #5F323E;
+    }
+
+    footer {
+      margin-top: 2.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.875rem;
+      color: var(--muted);
+      text-align: center;
+      animation: rise 0.8s 0.35s ease-out both;
+    }
+
+    @media (max-width: 560px) {
+      .page {
+        width: min(100% - 1.25rem, var(--max));
+        padding: 2.25rem 0 3.5rem;
+      }
+
+      section {
+        padding: 1.2rem 1.15rem 1.3rem;
+        border-radius: 16px;
+      }
+
+      section:hover {
+        transform: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">Trainplain</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 10, 2026</p>
+    </header>
+
+    <p class="intro">
+      Trainplain is an iOS app designed to make tracking and managing your workouts simple. We believe your workout information should remain private.
+    </p>
+
+    <main>
+      <section>
+        <h2>Data Collection and Storage</h2>
+        <p>
+          Trainplain does not collect your personal information or upload your workout data to developer-operated servers.
+        </p>
+        <p>
+          Your saved workouts, exercises, sets, reps, weights, notes, and workout history are stored locally on your device. This information is used to manage your workouts, track workout progress, and display workout history.
+        </p>
+        <p>
+          Trainplain does not require an account or use its own cloud synchronization service.
+        </p>
+      </section>
+
+      <section>
+        <h2>Widgets and Live Activities</h2>
+        <p>
+          Trainplain uses Apple's Home Screen widgets, Live Activities, and Dynamic Island to display workout information, including upcoming workouts, recent activity, workout progress, and exercise details.
+        </p>
+        <p>
+          These features use information stored locally on your device. Trainplain does not use external servers or remote push notifications to update them.
+        </p>
+      </section>
+
+      <section>
+        <h2>Backup and Restore</h2>
+        <p>
+          Trainplain allows you to export your saved workouts and completed workout history as a backup file. You choose where to save this file, including the option to use iCloud Drive or other storage services.
+        </p>
+        <p>
+          You can restore a previously exported backup, which replaces your existing saved workouts and workout history. Workouts currently in progress are not included in backup files.
+        </p>
+        <p>
+          Trainplain does not receive or store copies of your exported backup files.
+        </p>
+      </section>
+
+      <section>
+        <h2>Analytics and Sharing</h2>
+        <p>
+          Trainplain does not contain advertisements, third-party analytics, or tracking software.
+        </p>
+        <p>
+          Your workout information is not automatically shared with third parties. Backup files are shared or saved only when you choose to export them.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your Privacy Choices</h2>
+        <p>
+          You can delete saved workouts and individual completed workouts within the app. Deleting a saved workout does not remove workouts already recorded in your history.
+        </p>
+        <p>
+          Deleting Trainplain removes its locally stored app data from your device. Previously exported backup files and older device backups may retain copies of your workout information.
+        </p>
+        <p>
+          Trainplain does not require access to Apple Health, your location, contacts, photos, or calendars.
+        </p>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy as the app evolves. Any updates will be reflected on this page.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          If you have questions about this Privacy Policy, contact us at:
+        </p>
+        <p>
+          <a href="mailto:safmobilehelp@gmail.com">safmobilehelp@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Trainplain
+    </footer>
+  </div>
+</body>
+</html>
